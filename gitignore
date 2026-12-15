@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Streamlit secrets (NEVER commit API keys)
+.streamlit/secrets.toml
+
+# Local environment
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.vscode/
